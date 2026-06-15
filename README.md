@@ -1,4 +1,15 @@
-# LittleStarsKidswear
+# LittleStarsKidswear - Kidswear Brand Website
+A responsive, high-performance e-commerce front-end application built with Angular, TypeScript.
+
+## 🛠️ Tech Stack & Architecture
+* **Language:** TypeScript (Strict Mode)
+* **Styling:** Component-driven CSS/SCSS with a focus on responsive layouts
+* **Best Practices:** Semantic HTML, modular component architecture, and clean code principles
+
+## 🚀 Key Features Implemented
+* **Responsive Layout:** Optimized for seamless performance across mobile, tablet, and desktop views.
+* **Performance Focused:** Minimal external dependencies to ensure fast loading times and optimal Core Web Vitals.
+* **Component Reusability:** Built using a modular approach to mimic an enterprise design system.
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.12.
 
