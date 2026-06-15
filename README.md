@@ -1,4 +1,4 @@
-# LittleStarsKidswear - Kidswear Brand Website
+# LittleStarsKidswear - https://kidswear-brand-website-cmx3.vercel.app/
 A responsive, high-performance e-commerce front-end application built with Angular, TypeScript.
 
 ## 🛠️ Tech Stack & Architecture
